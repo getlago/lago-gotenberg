@@ -30,7 +30,7 @@ ARG RUNTIME_IMAGE=ghcr.io/getlago/gotenberg-base:20261202-r2821@sha256:6795d0edb
 # renovate: datasource=github-releases depName=gotenberg/gotenberg
 # sha256: https://github.com/gotenberg/gotenberg/archive/refs/tags/${VERSION}.tar.gz
 ARG GOTENBERG_VERSION=v9.13.0
-ARG GOTENBERG_SHA256=0faaaeac69cb17246e21320366b914e54b054b0a54f3b5f9015bf5a6e2f7fa2d
+ARG GOTENBERG_SHA256=a216bd7a481e7043dc45ddf6201be1e74a2186d39b1626632c2b6dd13960ff87
 # lok: gotenberg 9 converts office documents through LibreOfficeKit with this
 # binary, in place of unoconverter. Upstream publishes checksums.txt with each
 # release; bump the version and both per-arch sha256 together, from it.
