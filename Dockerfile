@@ -19,8 +19,8 @@
 # publishes a base only when its digest moves, so each image's newest tag is
 # the commit that last changed it.
 
-ARG BUILD_IMAGE=ghcr.io/getlago/gotenberg-build:20261202-r2822@sha256:265bba7ac6af064f9b38bb32802a747770cb1118faed451ab481ab7d5b10905e
-ARG RUNTIME_IMAGE=ghcr.io/getlago/gotenberg-base:20261202-r2821@sha256:6795d0edb692e481c0ef495ff0ca6b479790d7545b27a6f2617cc8f8661188ff
+ARG BUILD_IMAGE=ghcr.io/getlago/gotenberg-build:20261231-r4592@sha256:449b70d714c036ed6d9c103f7eb49dc506cd5609fbcd361c7f056704bc1d5594
+ARG RUNTIME_IMAGE=ghcr.io/getlago/gotenberg-base:20261231-r4591@sha256:0747375e24e9caead41a715cceeabbdee8bd9f0734b72cd00d49b5aa9dce9f58
 
 # Pinned upstream downloads. Renovate moves each *_VERSION (getlago/lago-packages
 # renovate/pinned-downloads), and the PR workflow recomputes the matching
